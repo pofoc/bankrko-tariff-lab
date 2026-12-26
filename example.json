@@ -1,0 +1,32 @@
+{
+  "months": [
+    {
+      "payments": 12,
+      "cardSales": 80000,
+      "transfers": 70000
+    },
+    {
+      "payments": 48,
+      "cardSales": 350000,
+      "transfers": 170000
+    }
+  ],
+  "plans": [
+    {
+      "fee": 0,
+      "included": 10,
+      "extraPayment": 30,
+      "acquiringBps": 200,
+      "transferLimit": 50000,
+      "excessBps": 100
+    },
+    {
+      "fee": 1190,
+      "included": 40,
+      "extraPayment": 20,
+      "acquiringBps": 140,
+      "transferLimit": 150000,
+      "excessBps": 50
+    }
+  ]
+}
